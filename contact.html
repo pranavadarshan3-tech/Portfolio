@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Get in touch with PD about your next design or development project." />
+    <title>Contact — PD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="PD home"><span class="brand-mark">PD</span><span>PD<span class="brand-period">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+      <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="skills.html">Skills</a><a class="nav-link" href="projects.html">Projects</a><a class="nav-link nav-contact active" aria-current="page" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="contact section-block page-content" aria-labelledby="contact-title">
+      <div class="section-shell contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow">04 — YOUR TURN</p>
+          <h1 id="contact-title">Let’s make<br />something <span>matter.</span></h1>
+          <p>Have a good one in mind? I’d love to hear what you’re thinking.</p>
+          <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+          <div class="social-links"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="How should I call you?" autocomplete="name" required /></div>
+          <div class="form-row"><label for="email">Your email</label><input id="email" name="email" type="email" placeholder="you@somewhere.com" autocomplete="email" required /></div>
+          <div class="form-row"><label for="message">A little about your project</label><textarea id="message" name="message" rows="3" placeholder="The big idea, the small details, anything..." required></textarea></div>
+          <button class="button button-dark submit-button" type="submit">Send a note <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </main>
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">PD</span><span>PD<span class="brand-period">.</span></span></a>
+      <span>DESIGNED WITH CARE · © <span class="current-year">2026</span></span><a href="index.html">BACK TO HOME ↑</a>
+    </footer>
+  </body>
+</html>
